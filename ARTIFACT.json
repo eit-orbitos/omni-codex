@@ -19,10 +19,13 @@
   "data_in_example": "SYNTHETIC_DEMO",
   "software_tests_passed": 39,
   "zenodo_doi": "10.5281/zenodo.24933319",
-  "publication_note": "Zenodo publication and GitHub pre-release verified on 2026-12-07. The exact ZIP and tagged source are unchanged. ORCID work entry is not yet verified.",
+  "publication_note": "Zenodo publication, GitHub pre-release and public ORCID DOI work entry verified on 2026-12-07. The exact ZIP and tagged source are unchanged. Kimi review remains pending.",
   "zenodo_record_url": "https://zenodo.org/records/24933319",
   "zenodo_observed_md5": "37c9e0a0cef98eb4e2c8f9c8abd1b2b8",
   "github_release_url": "https://github.com/eit-orbitos/omni-codex/releases/tag/v1.4.1-rc1",
   "github_tag": "v1.4.1-rc1",
-  "github_prerelease": true
+  "github_prerelease": true,
+  "orcid_record_url": "https://orcid.org/0009-0009-8343-662X",
+  "orcid_work_status": "DOI_IMPORTED_SAVED_AND_PUBLICLY_VERIFIED",
+  "orcid_work_doi": "10.5281/zenodo.24933319"
 }
