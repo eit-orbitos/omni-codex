@@ -1,0 +1,23 @@
+{
+  "title": "Omni-CodeX: Descriptive Ratings Pilot",
+  "version": "1.4.1-rc1",
+  "authors": [
+    "Toni Mladenovski",
+    "Mihail Mladenski"
+  ],
+  "artifact": {
+    "file_name": "OMNI_CODEX_V1_4_1_REVIEW_CANDIDATE.zip",
+    "size_bytes": 499694,
+    "sha256": "e086fbb03b25ded483a967852c90f16ecce6fd5f4ccf30ea02a883bb84dc8e97",
+    "md5": "37c9e0a0cef98eb4e2c8f9c8abd1b2b8",
+    "git_blob_sha": "bc8c41440f3831c96d67cc564536d384d5a3458f"
+  },
+  "source_commit": "4b15dddf5dca6629ca873edbe4093c03e1442538",
+  "source_url": "https://github.com/eit-orbitos/omni-codex/commit/4b15dddf5dca6629ca873edbe4093c03e1442538",
+  "source_tree": "56d8a3ab3e6ce0c3a8320c3fee75d08cf93bd476",
+  "proof_status": "NOT_PROOF",
+  "data_in_example": "SYNTHETIC_DEMO",
+  "software_tests_passed": 39,
+  "zenodo_doi": null,
+  "publication_note": "GitHub distribution artifact; Zenodo publication is not yet verified."
+}
