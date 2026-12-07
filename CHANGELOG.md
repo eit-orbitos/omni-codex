@@ -18,6 +18,8 @@ This candidate follows a local software review and a Gemini response to the supp
 
 ### Documentation and evidence
 
+- Add Mihail Mladenski as coauthor in current author metadata, the protocol, citation file, and source header, as requested by the user. Historical archives and captured review text retain their original attribution.
+
 - Supply the revised pilot protocol and editorial errata for the historical manuscript.
 - Preserve the original custom EIT license without substituting another license.
 - Preserve the original V1.4 ZIP byte-for-byte under baseline/.

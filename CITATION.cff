@@ -9,6 +9,8 @@ repository-code: "https://github.com/eit-orbitos/omni-codex"
 authors:
   - family-names: Mladenovski
     given-names: Toni
+  - family-names: Mladenski
+    given-names: Mihail
 abstract: >-
   Candidate software for descriptive analysis of human ratings of scientific,
   meaning-oriented, and symbolic-linguistic stimuli. The scoring conventions

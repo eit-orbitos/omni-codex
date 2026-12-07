@@ -1,7 +1,7 @@
 # Omni-CodeX 1.4.1-rc1 — publication plan
 
 This document describes the publication workflow for **Omni-CodeX: Descriptive
-Ratings Pilot**, a candidate software package by Toni Mladenovski. It is not a
+Ratings Pilot**, a candidate software package by Toni Mladenovski and Mihail Mladenski. It is not a
 validated research instrument. `NOT_PROOF` applies to this package and its
 results. External review status is recorded separately in the package's review
 evidence; this plan does not assert that a Kimi or Gemini review was completed.
@@ -50,7 +50,7 @@ optional link. When depositing this package, enter the existing custom license
 and its exact text; do not retain the form's default CC-BY license by accident.
 See [Zenodo: Licenses and rights](https://help.zenodo.org/docs/deposit/describe-records/licenses/).
 
-`CITATION.cff` contains the software title, version, author's name, and verified
+`CITATION.cff` contains the software title, version, both authors' names, and verified
 repository URL. It omits unverified DOI and ORCID identifiers and release dates.
 Add those only when the corresponding publication actually exists. The citation metadata is not a
 declaration of human peer review or scientific validation.
@@ -78,7 +78,7 @@ and [Zenodo: Zenodo JSON file](https://help.zenodo.org/docs/github/describe-soft
    attach the verified artifacts as appropriate, and record the release URL.
    Wait for Zenodo processing; a release click alone does not verify a DOI.
 5. **Verify the Zenodo record.** Check the archived source, title, version,
-   author, description, and custom license. Record the actual DOI and record
+   both authors, description, and custom license. Record the actual DOI and record
    URL. If the automated path cannot represent the selected metadata, use the
    manual deposit workflow below rather than silently substituting metadata.
 6. **Add the published work to ORCID.** Use the verified DOI to retrieve the

@@ -2,7 +2,7 @@
 
 **Protocol ID:** `OMNI_RATING_PILOT_V1`  
 **Project:** Omni-CodeX / NOVA Q  
-**Author attribution:** Mr. Toni Mladenovski  
+**Author attribution:** Mr. Toni Mladenovski and Mihail Mladenski  
 **Document role:** Prospective instrument and analysis specification  
 **Evidence status:** Proposed pilot; no participant results are reported here  
 **Proof status:** `NOT_PROOF`

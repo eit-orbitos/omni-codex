@@ -1,6 +1,6 @@
 """Omni-CodeX 1.4.1-rc1: descriptive analysis of a revised rating pilot.
 
-Author: Mr. Toni Mladenovski / NOVA Q / EIT.
+Authors: Mr. Toni Mladenovski and Mihail Mladenski / NOVA Q / EIT.
 
 This module implements OMNI_RATING_PILOT_V1, an explicitly revised, proposed
 protocol. It does not implement the original EXP_03 forced-choice questionnaire.

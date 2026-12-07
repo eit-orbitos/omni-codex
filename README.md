@@ -1,6 +1,6 @@
 # Omni-CodeX / NOVA Q — Descriptive Ratings Pilot
 
-**Version:** 1.4.1-rc1 · **Author:** Mr. Toni Mladenovski · **Status:** research software candidate
+**Version:** 1.4.1-rc1 · **Authors:** Mr. Toni Mladenovski and Mihail Mladenski · **Status:** research software candidate
 
 Repository: [eit-orbitos/omni-codex](https://github.com/eit-orbitos/omni-codex).
 
@@ -122,10 +122,10 @@ The executed test output is included under `evidence/LOCAL_TESTS_V1_4_1.txt`: **
 - `baseline/`: unchanged original V1.4 archive, which in turn preserves V1.3 and the historical bilingual manuscript.
 - `LICENSE` and `CITATION.cff`: original custom license and citation metadata.
 
-The historical manuscript and historical code are preserved for traceability. Their anticipated findings are not observed results. Read [the manuscript errata](docs/MANUSCRIPT_ERRATA.md) before quoting its scientific explanations or experimental conclusions. The conceptual science/spirituality/language synthesis is the author's framework; this candidate implements a limited descriptive survey analyzer.
+The historical manuscript and historical code are preserved for traceability. Their anticipated findings are not observed results. Read [the manuscript errata](docs/MANUSCRIPT_ERRATA.md) before quoting its scientific explanations or experimental conclusions. The conceptual science/spirituality/language synthesis is a proposed framework; this candidate implements a limited descriptive survey analyzer. Current coauthor attribution is recorded in [AUTHORS.md](AUTHORS.md) and CITATION.cff; the historical archives retain their original metadata.
 
 ## License and attribution
 
 The original **EIT SAFE RESEARCH LICENSE** is reproduced unchanged in `LICENSE`. This package does not silently substitute a standard open-source or Creative Commons license. `ARTICLE_6_SUPREME` is an author-declared project label; the software does not independently certify or enforce an unspecified Article 6.
 
-Author: **Mr. Toni Mladenovski**, NOVA Q / EIT. Cite the actual version used. DOI, ORCID, repository, and publication status must be taken from verified publication records, not inferred from filenames such as GITHUB_READY.
+Authors: **Mr. Toni Mladenovski and Mihail Mladenski**, NOVA Q / EIT. Cite the actual version used. DOI, ORCID, repository, and publication status must be taken from verified publication records, not inferred from filenames such as GITHUB_READY.

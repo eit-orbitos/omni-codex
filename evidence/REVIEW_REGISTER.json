@@ -35,16 +35,20 @@
     "reviewed_scope": "Supplied V1.4 source, tests, README only"
   },
   "attribution_note": "The response is a TinyFish-captured AI conversation. File hashes link recorded bytes and review scope; they do not authenticate the model provider. This is not human peer review or scientific validation.",
-  "author": {
-    "name": "Toni Mladenovski"
-  },
   "local_validation": {
     "status": "PASSED",
     "test_count": 39,
     "python": "3.12.16",
     "evidence_file": "evidence/LOCAL_TESTS_V1_4_1.txt",
     "source_version": "1.4.1-rc1",
-    "scope": "software regression tests; no participant experiment"
+    "scope": "software regression tests; no participant experiment",
+    "tested_source_sha256": "96557d172b8225d08d7a6d1b13f6aeedb5831fd3eb4331f6afb1937e86fb86cd",
+    "post_test_changes": "Module author docstring only; executable AST verified unchanged. Tests not rerun for metadata-only attribution update."
   },
-  "candidate_external_rereview": "NOT_PERFORMED"
+  "candidate_external_rereview": "NOT_PERFORMED",
+  "reviewed_v1_4_author": "Toni Mladenovski",
+  "candidate_authors": [
+    "Toni Mladenovski",
+    "Mihail Mladenski"
+  ]
 }
