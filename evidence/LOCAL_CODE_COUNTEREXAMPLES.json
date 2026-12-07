@@ -1,0 +1,55 @@
+{
+  "blank_formula_pair": [
+    {
+      "sr": "",
+      "en": " ",
+      "present_in_both": true
+    }
+  ],
+  "formula_substring": [
+    {
+      "sr": "E=mc^2",
+      "en": "E=mc^2",
+      "present_in_both": true
+    }
+  ],
+  "empty_generator_registry": [],
+  "regular_participants": {
+    "mean": 3.0,
+    "n": 2
+  },
+  "whitespace_alias_participant": {
+    "mean": 2.3333333333333335,
+    "n": 3
+  },
+  "whitespace_alias_stimulus": 2,
+  "disjoint_participant_cohorts": {
+    "unique_participants": 9,
+    "participants_in_all_nine_conditions": 0,
+    "combined_status": "DESCRIPTIVE_ONLY",
+    "combined_sum": 9.0,
+    "combined_mean": 3.0
+  },
+  "missing_required_field": {
+    "exception": "KeyError",
+    "message": "'experiment_id'"
+  },
+  "none_rating": {
+    "exception": "TypeError",
+    "message": "float() argument must be a string or a real number, not 'NoneType'"
+  },
+  "float_rating": 3.25,
+  "string_rating": 3.0,
+  "unhashable_category": {
+    "exception": "TypeError",
+    "message": "unhashable type: 'list'"
+  },
+  "stimulus_category_conflict": 2,
+  "arbitrary_source_hash_receipt": {
+    "provider_label": "Kimi",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "response_sha256": "d7b93a7982e81b6bff23a9ccb11176448c330c640e10387aee01f2121009625f",
+    "status": "RESPONSE_SUPPLIED_UNVERIFIED",
+    "proof_status": "NOT_PROOF"
+  }
+}

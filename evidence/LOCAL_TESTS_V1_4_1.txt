@@ -1,0 +1,51 @@
+Omni-CodeX 1.4.1-rc1 local software tests
+Python: 3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]
+Working directory: /workspace/scratch/c9646acb1b03/work/v1_4_1
+Command: /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -m unittest discover -s tests -v
+
+test_contrast_suppressed_for_mismatched_within_cohorts (test_v141.AnalysisTests.test_contrast_suppressed_for_mismatched_within_cohorts) ... ok
+test_default_report_has_no_composite (test_v141.AnalysisTests.test_default_report_has_no_composite) ... ok
+test_disjoint_cells_suppress_within_participant_indices (test_v141.AnalysisTests.test_disjoint_cells_suppress_within_participant_indices) ... ok
+test_empty_input_has_no_numeric_composite (test_v141.AnalysisTests.test_empty_input_has_no_numeric_composite) ... ok
+test_generator_input_and_categorical_counts (test_v141.AnalysisTests.test_generator_input_and_categorical_counts) ... ok
+test_matching_within_experiments_is_not_matching_across_experiments (test_v141.AnalysisTests.test_matching_within_experiments_is_not_matching_across_experiments) ... ok
+test_missing_condition_suppresses_index_and_composite (test_v141.AnalysisTests.test_missing_condition_suppresses_index_and_composite) ... ok
+test_opt_in_complete_within_participant_composite (test_v141.AnalysisTests.test_opt_in_complete_within_participant_composite) ... ok
+test_participant_weighting_differs_from_raw_trial_distribution (test_v141.AnalysisTests.test_participant_weighting_differs_from_raw_trial_distribution) ... ok
+test_reversed_order_contrast_remains_negative (test_v141.AnalysisTests.test_reversed_order_contrast_remains_negative) ... ok
+test_unmatched_composite_is_explicitly_unvalidated (test_v141.AnalysisTests.test_unmatched_composite_is_explicitly_unvalidated) ... ok
+test_example_csv_stdout_is_valid_json (test_v141.CLITests.test_example_csv_stdout_is_valid_json) ... ok
+test_existing_output_refused_unless_explicit_overwrite (test_v141.CLITests.test_existing_output_refused_unless_explicit_overwrite) ... ok
+test_hardlink_to_input_csv_cannot_be_overwritten (test_v141.CLITests.test_hardlink_to_input_csv_cannot_be_overwritten) ... ok
+test_input_csv_cannot_be_overwritten (test_v141.CLITests.test_input_csv_cannot_be_overwritten) ... ok
+test_malformed_csv_input_is_error (test_v141.CLITests.test_malformed_csv_input_is_error) ... ok
+test_blank_or_malformed_registry_rejected (test_v141.FormulaTests.test_blank_or_malformed_registry_rejected) ... ok
+test_complete_normalized_lines_match (test_v141.FormulaTests.test_complete_normalized_lines_match) ... ok
+test_lines_are_not_joined_and_registry_is_single_line (test_v141.FormulaTests.test_lines_are_not_joined_and_registry_is_single_line) ... ok
+test_substring_and_prose_do_not_match (test_v141.FormulaTests.test_substring_and_prose_do_not_match) ... ok
+test_text_types_and_semantic_variants_are_not_assumed (test_v141.FormulaTests.test_text_types_and_semantic_variants_are_not_assumed) ... ok
+test_changed_source_changes_receipt_hash (test_v141.ReceiptTests.test_changed_source_changes_receipt_hash) ... ok
+test_empty_nontext_and_oversized_response_rejected (test_v141.ReceiptTests.test_empty_nontext_and_oversized_response_rejected) ... ok
+test_invalid_sources_scope_and_urls_rejected (test_v141.ReceiptTests.test_invalid_sources_scope_and_urls_rejected) ... ok
+test_receipt_hashes_actual_source_prompt_and_response (test_v141.ReceiptTests.test_receipt_hashes_actual_source_prompt_and_response) ... ok
+test_bad_experiment_or_category_types (test_v141.ValidationTests.test_bad_experiment_or_category_types) ... ok
+test_case_sensitive_identifiers_remain_distinct (test_v141.ValidationTests.test_case_sensitive_identifiers_remain_distinct) ... ok
+test_duplicate_trial_rejected (test_v141.ValidationTests.test_duplicate_trial_rejected) ... ok
+test_exp_three_requires_all_five_revised_ratings (test_v141.ValidationTests.test_exp_three_requires_all_five_revised_ratings) ... ok
+test_exp_two_categorical_register_required (test_v141.ValidationTests.test_exp_two_categorical_register_required) ... ok
+test_explicit_protocol_provenance_and_design (test_v141.ValidationTests.test_explicit_protocol_provenance_and_design) ... ok
+test_identifier_whitespace_rejected_before_grouping (test_v141.ValidationTests.test_identifier_whitespace_rejected_before_grouping) ... ok
+test_integer_csv_representations (test_v141.ValidationTests.test_integer_csv_representations) ... ok
+test_invalid_rows_and_records_have_context (test_v141.ValidationTests.test_invalid_rows_and_records_have_context) ... ok
+test_missing_and_unknown_fields (test_v141.ValidationTests.test_missing_and_unknown_fields) ... ok
+test_nonordinal_and_missing_ratings_rejected (test_v141.ValidationTests.test_nonordinal_and_missing_ratings_rejected) ... ok
+test_required_keyword_arguments (test_v141.ValidationTests.test_required_keyword_arguments) ... ok
+test_stimulus_category_conflict_rejected (test_v141.ValidationTests.test_stimulus_category_conflict_rejected) ... ok
+test_superset_score_five_rules (test_v141.ValidationTests.test_superset_score_five_rules) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.163s
+
+OK
+
+Exit code: 0
